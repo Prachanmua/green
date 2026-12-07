@@ -41,7 +41,8 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .hand{font:700 19px/1.15 "Gaegu",cursive;color:var(--acc)}
 .stage{position:relative}
 .stage .moon{position:absolute;width:118px;left:2%;top:6%;border-radius:50%;border:5px solid #fff;background:#fff;transform:rotate(10deg);box-shadow:0 6px 18px #0002;z-index:2}
-.mnote{position:absolute;left:0;top:calc(6% + 128px);transform:rotate(-5deg);white-space:nowrap}
+.mwrap{position:absolute;left:2%;top:0;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px}.stage .mwrap .moon{position:static}
+.mnote{font-size:17px;text-align:center;transform:rotate(-6deg);white-space:nowrap}
 .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.quick a{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--card)}.quick a:hover{border-color:var(--acc);color:var(--acc)}
 .kpis{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 a.k{text-decoration:none;color:inherit;position:relative;transition:border-color .2s}
@@ -51,7 +52,7 @@ a.k em{position:absolute;right:14px;top:12px;transform:rotate(-4deg);font-style:
 nav a.cvl{color:var(--acc)!important;font-weight:600;border:1.5px solid var(--acc);border-radius:999px!important;padding:6px 14px!important;margin-left:6px}
 .contact .wrap{position:relative}.cmoon{position:absolute;right:0;top:-10px;width:150px;opacity:.9;transform:rotate(-8deg);pointer-events:none}
 @media (prefers-color-scheme:dark){.cmoon{filter:invert(1)}}
-@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr!important}.stage .moon{width:84px;left:auto;right:0;top:-10px}.mnote{display:none}.cmoon{position:static;display:block;width:96px;margin:0 auto 6px;transform:rotate(-6deg)}a.k em{position:static;display:block;margin-top:6px}}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr!important}.stage .moon{width:84px}.mwrap{left:auto;right:0;top:-10px}.mnote{display:none}.cmoon{position:static;display:block;width:96px;margin:0 auto 6px;transform:rotate(-6deg)}a.k em{position:static;display:block;margin-top:6px}}
 </style>
 </head>
 <body>
@@ -103,7 +104,7 @@ nav a.t.on{box-shadow:inset 0 -2px 0 var(--acc)}
     <p class="quick"><a href="#contact">Email</a><a href="https://www.linkedin.com/in/pongpoch-wetchapram-a45208226">LinkedIn</a><a href="https://drive.google.com/drive/folders/1LYccDEMR8s8U1NkNjRFCCemDniLgh0W7">All files on Drive</a></p>
   </div>
   <div class="stage">
-    <div class="portrait"><img src="img/photo.jpg" alt="Portrait of Green Wetchapram"></div><img class="moon" src="img/moon_sticker.png" alt="Prachanmua, the moon mascot I draw as"><span class="hand mnote">me, and my art alter-ego</span>
+    <div class="portrait"><img src="img/photo.jpg" alt="Portrait of Green Wetchapram"></div><div class="mwrap"><img class="moon" src="img/moon_sticker.png" alt="Prachanmua, the moon mascot I draw as"><span class="hand mnote">me, and my<br>art alter-ego</span></div>
     <a class="phone" href="#proof-reel" aria-label="Watch the 1.06M-view reel on Facebook">
       <img src="img/reel_frame.jpg" alt="" style="object-position:center 60%">
       <div class="ov"><b>1.06M</b><small>views · top GTPRO reel</small>
