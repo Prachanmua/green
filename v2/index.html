@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Wetchapram · Portfolio</title>
+<meta name="description" content="Creative Content Lead · Performance Creative · Video & Social · AI Workflow Systems. 1.8M YouTube views, 1.06M reel views, THB 1.3M sales in a month.">
+<meta property="og:title" content="Pongpoch (Green) Wetchapram · Portfolio">
+<meta property="og:description" content="Creative Content Lead · Performance Creative · Video & Social · AI Workflow Systems.">
+<meta property="og:image" content="https://prachanmua.github.io/green/img/thumb5.jpg">
+<meta property="og:url" content="https://prachanmua.github.io/green/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident creative lead, results first, a little dark-fantasy at the end
+   IDEA: an editor's timeline — each section is a clip on the reel, numbers are timecodes
+   PICTURE: a 9:16 phone frame playing the top reel beside the portrait, stats as overlay
+   COLOUR and TYPE: deep plum ground, paper white, one coral accent; Space Grotesk + Inter
+   LAYOUT: sticky clip-strip nav, full-width bands, cards that open the real links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101216);--ink:light-dark(#111318,#eef0f3);--mut:light-dark(#5b6170,#a9afbb);--plum:light-dark(#f4f6fb,#171a21);--plum2:light-dark(#ffffff,#1e222b);--acc:light-dark(#3550f0,#9aaaff);--on-acc:light-dark(#fff,#0c1233);--hl:#ffd84d;--card:light-dark(#fff,#191c23);--line:light-dark(#e6e8ee,#2b303a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.8vw,48px);border-left:6px solid var(--acc);padding-left:14px}
+.badge{position:absolute;top:12px;left:12px;z-index:2;background:#fff;color:#111318;border-radius:999px;padding:5px 12px;font-size:13.5px;font-weight:600;box-shadow:0 4px 14px -6px #0006}.card .th .badge b{font:700 14px/1 "Space Grotesk";color:#3550f0;text-shadow:none;position:static}
+.artg .lede{padding-left:0}h3{font-size:19px}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lede{color:var(--mut);max-width:62ch;margin:12px 0 28px;padding-left:20px;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+@font-face{font-family:"Gaegu";src:url(fonts/gaegu-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+.hand{font:700 19px/1.15 "Gaegu",cursive;color:var(--acc)}
+.stage{position:relative}
+.stage .moon{position:absolute;width:118px;left:2%;top:6%;border-radius:50%;border:5px solid #fff;background:#fff;transform:rotate(10deg);box-shadow:0 6px 18px #0002;z-index:2}
+.mnote{position:absolute;left:0;top:calc(6% + 128px);transform:rotate(-5deg);white-space:nowrap}
+.quick{display:flex;gap:18px;margin-top:14px;font-size:15px}.quick a{color:var(--mut)}.quick a:hover{color:var(--acc)}
+.kpis{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+a.k{text-decoration:none;color:inherit;position:relative;transition:border-color .2s}
+a.k:hover{border-color:var(--acc)}
+a.k.hot{background:light-dark(#fff6cc,#2a2610);border-color:light-dark(#f1d566,#6b5a12)}
+a.k em{position:absolute;right:14px;top:12px;transform:rotate(-4deg);font-style:normal}
+nav a.cvl{color:var(--acc)!important;font-weight:600}
+.contact .wrap{position:relative}.cmoon{position:absolute;right:0;top:-10px;width:150px;opacity:.9;transform:rotate(-8deg)}
+@media (prefers-color-scheme:dark){.cmoon{filter:invert(1)}}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr!important}.stage .moon{width:84px;left:auto;right:0;top:-10px}.mnote{display:none}.cmoon{width:90px;top:-30px}a.k em{position:static;display:block;margin-top:6px}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:light-dark(#ffffffee,#101216ee);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;padding:0 max(3vw,12px);overflow-x:auto;scrollbar-width:none}
+nav .me{font-family:"Space Grotesk";font-weight:700;margin-right:auto;padding:16px 10px 16px 0;white-space:nowrap}
+nav .wrap>*{flex:none}
+@media(max-width:700px){nav .me{display:none}}
+nav a.t{flex:none;text-decoration:none;padding:9px 13px;border-radius:8px;font-size:14.5px;color:var(--mut);white-space:nowrap}
+nav a.t:hover,nav a.t.on{background:light-dark(#eef1ff,#1e2433);color:var(--ink)}
+nav a.t.on{box-shadow:inset 0 -2px 0 var(--acc)}
+</style>
+<nav aria-label="Sections"><div class="wrap">
+  <span class="me">Green Wetchapram</span>
+  <a class="t" href="#proof-start">Start here</a><a class="t" href="#work">Work</a><a class="t" href="#results">Results</a><a class="t" href="#more">More</a><a class="t" href="#experience">Experience</a><a class="t" href="#ai">AI workflow</a><a class="t" href="#art">Art</a><a class="t cvl" href="https://drive.google.com/file/d/19k56xZjAJQM-KgArloim3ZtXrup--kIQ/view">CV ↓</a><a class="t" href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{background:var(--plum);color:var(--ink);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;background:radial-gradient(circle,#3550f022,transparent 68%)}
+.hero .wrap{position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px)}.hero h1 span{color:var(--acc)}
+.role{font-size:clamp(18px,2.2vw,22px);color:var(--ink);margin:14px 0 6px;font-weight:500}
+.hero p.sum{color:var(--mut);max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stage{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:14px;min-height:400px}
+.phone{width:min(240px,48%);aspect-ratio:9/16;border-radius:26px;background:#15171c;border:7px solid #15171c;box-shadow:0 30px 60px -24px #1b2340aa;position:relative;overflow:hidden;text-decoration:none;color:#fff}
+.phone img{width:100%;height:46%;object-fit:cover;display:block}
+.phone .ov{padding:14px 13px}.phone b{font:700 34px/1 "Space Grotesk";display:block}
+.phone small{display:block;color:#b8bcc6;font-size:12.5px;margin-top:4px}
+.bar{height:5px;border-radius:3px;background:#2b3040;margin:12px 0 5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.portrait{width:min(170px,36%);aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:4px solid #fff;transform:translateY(-36px) rotate(-3deg);box-shadow:0 20px 40px -18px #000a}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.tc{position:absolute;left:0;right:0;bottom:0;height:26px;background:repeating-linear-gradient(90deg,var(--acc) 0 2px,transparent 2px 22px);opacity:.18}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{min-height:340px;order:-1}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Pongpoch <span>(Green)</span> Wetchapram</h1>
+    <p class="role">Creative Content Lead · Performance Creative · Video &amp; Social · AI Workflow Systems</p>
+    <p class="sum">7+ years in video and social content and 4 years leading teams of up to 8. I write the scripts and ad hooks, direct editors and designers, tie content to sales, and build AI workflows that ship content faster.</p>
+    <div class="cta">
+      <a class="btn solid" href="#results">See the results</a>
+      <a class="btn" href="https://drive.google.com/file/d/19k56xZjAJQM-KgArloim3ZtXrup--kIQ/view">Download CV</a>
+    </div>
+    <p class="quick"><a href="#contact">Email</a><a href="https://www.linkedin.com/in/pongpoch-wetchapram-a45208226">LinkedIn</a><a href="https://drive.google.com/drive/folders/1LYccDEMR8s8U1NkNjRFCCemDniLgh0W7">All files on Drive</a></p>
+  </div>
+  <div class="stage">
+    <div class="portrait"><img src="../img/photo.jpg" alt="Portrait of Green Wetchapram"></div><img class="moon" src="img/moon_sticker.png" alt="Prachanmua, the moon mascot I draw as"><span class="hand mnote">me, and my art alter-ego</span>
+    <a class="phone" href="#proof-reel" aria-label="Watch the 1.06M-view reel on Facebook">
+      <img src="../img/reel_frame.jpg" alt="" style="object-position:center 60%">
+      <div class="ov"><b>1.06M</b><small>views · top GTPRO reel</small>
+        <div class="bar"><i style="width:97.5%"></i></div><small>97.5% from non-followers</small>
+        <small style="margin-top:10px;color:#fff">5,333 link clicks ▸ see results</small></div>
+    </a>
+  </div>
+</div><div class="tc" aria-hidden="true"></div></header>
+
+<style>
+.map{width:100%;border-collapse:collapse;font-size:15.5px}
+.map td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.map td:first-child{white-space:nowrap}.map td:nth-child(2){color:var(--mut)}
+.go2{text-align:right;white-space:nowrap}.go2 a{display:inline-block;padding:6px 12px;margin:2px 0 2px 4px;border-radius:999px;background:light-dark(#eef1ff,#1e2433);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+.tour{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px;counter-reset:t;padding:0;list-style:none}
+.tour li{border-top:3px solid var(--acc);padding-top:10px;font-size:15px;color:var(--mut)}
+.tour li::before{counter-increment:t;content:"Step " counter(t);display:block;font:700 15px "Space Grotesk";color:var(--ink);margin-bottom:4px}
+@media(max-width:760px){.map td:first-child{white-space:normal}.map tr{display:grid;grid-template-columns:1fr;padding:8px 0;border-bottom:1px solid var(--line)}.map td{border:0;padding:2px 0}.go2{text-align:left}.go2 a{margin:6px 6px 0 0}.tour{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.k b{font:700 clamp(28px,3.4vw,38px)/1 "Space Grotesk";color:var(--acc);display:block;white-space:nowrap}
+.k span{display:block;color:var(--mut);font-size:14.5px;margin-top:8px}
+@media(max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="results"><div class="wrap">
+  <h2>Results</h2>
+  <p class="lede">Real numbers from platform insights and ad reports. Tap one to see the proof.</p>
+  <div class="kpis">
+    <a class="k" href="#proof-verb"><b>1.8M</b><span>views on a YouTube lesson I wrote, directed and shot</span></a>
+    <a class="k" href="#proof-tiktok"><b>THB 1.3M</b><span>onsite sales from my team's TikTok ads in one month</span></a>
+    <a class="k hot" href="#proof-fb"><b>THB 536K</b><span>tracked purchase value from one Facebook ad concept</span><em class="hand">one idea, 31 ads</em></a>
+    <a class="k" href="#proof-reel"><b>1.06M</b><span>views on a GTPRO reel, 97.5% non-followers</span></a>
+    <a class="k" href="#proof-testi"><b>3.32</b><span>best purchase ROAS on a GTPRO Facebook ad</span></a>
+    <a class="k" href="https://youtube.com/playlist?list=PLHlro8jR4XnE0GOSKiXhIUa_no6X3wToy"><b>26 eps</b><span>animated series funded from my proposal, all aired</span></a>
+  </div>
+</div></section>
+
+<style>
+.alt{background:light-dark(#f6f7f9,#14171c)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.grid .card[href="#proof-start"]{grid-column:span 2;grid-row:span 2}.grid .card[href="#proof-tiktok"]{grid-column:span 2}.grid .card[href="#proof-tiktok"] .th{aspect-ratio:auto;height:154px}.grid .card[href="#proof-start"] .th{aspect-ratio:auto;height:100%;min-height:0}.grid .card[href="#proof-start"] .th img{object-fit:cover;object-position:left center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card .th{aspect-ratio:16/9;background:var(--plum);color:#fff;display:flex;align-items:flex-end;padding:16px;position:relative;overflow:hidden}
+.card .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yt1{background:radial-gradient(circle at 70% 30%,#c0392b,#5c1414)}.play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:#fff}.play::after{content:"";position:absolute;left:26px;top:12px;border-left:16px solid #c0392b;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.card .th b{position:relative;font:700 30px/1 "Space Grotesk";text-shadow:0 2px 14px #0008}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.card .go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--acc);font-size:14.5px}
+.yt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.yt a{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;min-height:44px}
+.yt a b{font-family:"Space Grotesk";white-space:nowrap}
+.more{margin-top:14px;color:var(--mut);font-size:15px}.more a{white-space:nowrap}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid,.yt{grid-template-columns:1fr}.grid .card[href="#proof-start"]{grid-column:auto;grid-row:auto}.grid .card[href="#proof-tiktok"]{grid-column:auto}.grid .card[href="#proof-tiktok"] .th{aspect-ratio:16/9;height:auto}.grid .card[href="#proof-start"] .th{aspect-ratio:16/9;height:auto}}
+</style>
+<section class="band alt" id="work"><div class="wrap">
+  <h2>Work</h2>
+  <p class="lede">Tap a card to see its results.</p>
+  <div class="grid">
+    <a class="card" href="#proof-start"><div class="th"><img src="../img/start.jpg" alt="Start here: portfolio guide and 3-minute tour"></div><div class="bd"><h3>Portfolio guide</h3><span class="go">Open guide ▸</span></div></a>
+    <a class="card" href="#proof-reel"><div class="th"><span class="badge"><b>1.06M</b> views</span><img src="../img/reel_frame.jpg" alt="Frame from the 1.06M-view GTPRO reel" style="object-position:center 62%"></div><div class="bd"><h3>Top organic reel · GTPRO</h3><span class="go">See results ▸</span></div></a>
+    <a class="card" href="#proof-rsi"><div class="th"><span class="badge"><b>1.19M</b> views</span><img src="../img/rsi_cover.jpg" alt="RSI carousel cover" style="object-position:center 30%"></div><div class="bd"><h3>RSI carousel · GTPRO</h3><span class="go">See results ▸</span></div></a>
+    <a class="card" href="#proof-testi"><div class="th"><span class="badge"><b>84</b> purchases</span><img src="../img/testi.jpg" alt="Testimonial ad and its ad-manager results"></div><div class="bd"><h3>Testimonial video ad · GTPRO</h3><span class="go">See results ▸</span></div></a>
+    <a class="card" href="#proof-verb"><div class="th"><span class="badge"><b>1.8M</b> views</span><img src="../img/verbtobe.jpg" alt="Frame from the Verb to Be lesson"><span class="play" aria-hidden="true"></span></div><div class="bd"><h3>Verb to Be · KruDew English</h3><span class="go">See results ▸</span></div></a>
+    <a class="card" href="#proof-tiktok"><div class="th" style="background:#fff"><span class="badge"><b>THB 1.3M</b> sales</span><img src="../img/tiktok.jpg" alt="TikTok ads results table, May 2023" style="object-position:left top"></div><div class="bd"><h3>TikTok ads results · OpenDurian</h3><span class="go">See results ▸</span></div></a>
+    <a class="card" href="#proof-fb"><div class="th"><span class="badge"><b>THB 536K</b> tracked sales</span><img src="../img/fb_kd_post.jpg" alt="KruDew Facebook video ad" style="object-position:center 35%"></div><div class="bd"><h3>Facebook ads · OpenDurian</h3><span class="go">See results ▸</span></div></a>
+    <a class="card" href="#proof-manii"><div class="th"><span class="badge"><b>12 × 3 min</b> series</span><img src="../img/manii.jpg" alt="Manii pitch deck cover"></div><div class="bd"><h3>Animation IP pitch deck</h3><span class="go">See details ▸</span></div></a>
+    
+  </div>
+  <h3 style="margin-top:34px">KruDew English · YouTube lessons</h3>
+  <div class="yt">
+    <a href="https://www.youtube.com/watch?v=IznbxGpQsuA"><span>Verb to Be — explained in one video</span><b>1.8M</b></a>
+    <a href="https://www.youtube.com/watch?v=dPBmSFXPki4"><span>Verb to Do (Do–Does–Did)</span><b>670K</b></a>
+    <a href="https://www.youtube.com/watch?v=HY_h0Fx2tYc"><span>Present Simple Tense</span><b>360K</b></a>
+    <a href="https://www.youtube.com/watch?v=pmcuUci1X-o"><span>Verb to Have (Has–Have–Had)</span><b>350K</b></a>
+  </div>
+  <p class="more">More lessons: <a href="https://youtu.be/b58VR2sWES0">Pronoun</a> · <a href="https://youtu.be/wZUNL1oLcWw">Conjunctions</a> · <a href="https://www.youtube.com/watch?v=KD43515W4lY">Do vs Make</a> · <a href="https://www.youtube.com/watch?v=OittWDb9QMo">Subject–Verb Agreement</a> · <a href="https://www.youtube.com/watch?v=e-4AsCWWW5M">Present Continuous</a> · <a href="https://youtu.be/-8sS1laZ9RI">Prepositions</a> · <a href="https://www.youtube.com/watch?v=Xlas4U1mVTc">Talking about illness</a>. View counts as of December 2026.</p>
+</div></section>
+
+<style>
+.more2{display:grid;gap:30px}
+.mg h3{font-size:19px}.mg .mh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.mg .mh p{margin:2px 0 0;color:var(--mut);font-size:14.5px}.mg .mh a{font-weight:600;color:var(--acc);text-decoration:none;white-space:nowrap;padding:8px 0}
+.strip3{grid-template-columns:repeat(3,minmax(0,1fr))!important}.ptile{aspect-ratio:1;padding:14px;box-sizing:border-box;background:var(--plum);display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--ink)}.ptile b{font-size:16px}.ptile span{color:var(--mut);font-size:12.5px}.ptile ul{margin:6px 0 0;padding-left:16px;line-height:1.45}@media(max-width:760px){.strip3{grid-template-columns:1fr!important}.ptile{aspect-ratio:auto}}
+.strip2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.strip2 figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.strip2 img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.strip2 figcaption{font-size:13px;color:var(--mut);padding:7px 10px;background:var(--card)}
+@media(max-width:560px){.strip2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="more"><div class="wrap">
+  <h2>More work</h2>
+  <p class="lede">A few pieces from each folder.</p>
+  <div class="more2"><div class="mg"><div class="mh"><div><h3>GTPRO · Weekly carousels</h3><p>SMC trading lessons, 2 a week. Copy by me, design by my team.</p></div><a href="https://drive.google.com/drive/folders/1pq0E5fVMC311kcrnRDNtZGYmIGs_QjDH">Full folder ↗</a></div><div class="strip2"><figure><img src="../img/rsi_cover.jpg" alt="RSI · 1.19M views" loading="lazy"><figcaption>RSI · 1.19M views</figcaption></figure><figure><img src="../img/s/car1.jpg" alt="Breakaway Gap" loading="lazy"><figcaption>Breakaway Gap</figcaption></figure><figure><img src="../img/s/car2.jpg" alt="Read the whole mountain" loading="lazy"><figcaption>Read the whole mountain</figcaption></figure></div></div><div class="mg"><div class="mh"><div><h3>OpenDurian · KruDew English</h3><p>Ads, sales clips and lessons I wrote and directed.</p></div><a href="https://drive.google.com/drive/folders/1A2mE6fx616M_-QLC2-SYaDPfc3aZq2gc">Full folder ↗</a></div><div class="strip2"><figure><img src="../img/s/kd2.jpg" alt="TOEIC skit ad" loading="lazy"><figcaption>“From Nowhere” · TOEIC skit ad</figcaption></figure><figure><img src="../img/s/kd_tm.jpg" alt="20 sentences for immigration lesson" loading="lazy" style="object-position:30% center"><figcaption>20 immigration sentences · shot on location · 510K views</figcaption></figure><figure><img src="../img/verbtobe.jpg" alt="Verb to Be · 1.8M views" loading="lazy"><figcaption>Verb to Be · 1.8M views</figcaption></figure></div></div><div class="mg"><div class="mh"><div><h3>Graphic design · 2019–2024</h3><p>Retail promos and key visuals for clients.</p></div><a href="https://drive.google.com/drive/folders/1EQWce94Okn8zlbW9yOnF0KYhEn9d_Agu">Full folder ↗</a></div><div class="strip2"><figure><img src="../img/s/gd1.jpg" alt="Big Point campaign · Big C" loading="lazy"><figcaption>Big Point campaign · Big C</figcaption></figure><figure><img src="../img/s/gd2.jpg" alt="Retail promo · Big C" loading="lazy"><figcaption>Retail promo · Big C</figcaption></figure><figure><img src="../img/s/gd3.jpg" alt="Thai goddess key visual" loading="lazy"><figcaption>Thai goddess key visual</figcaption></figure></div></div><div class="mg"><div class="mh"><div><h3>Vithita Animation · Animation concepts</h3><p>Characters, stories and scripts I wrote for client pitches (freelance contract).</p></div><a href="https://youtu.be/7lu8OFE4Bsg">Watch the TPIS ad ↗</a></div><div class="strip2 strip3"><figure><img src="../img/s/tpis1.jpg" alt="TPIS 2D motion pitch deck" loading="lazy" style="object-fit:contain;background:#f2f2f2"><figcaption>TPIS · 4 ad concepts, 1 produced</figcaption></figure><figure><img src="../img/s/tpis3.jpg" alt="TPIS referral promotion concept slide" loading="lazy" style="object-fit:contain;background:#f2f2f2"><figcaption>Referral promo · script &amp; scenes</figcaption></figure><figure><div class="ptile"><b>Pang Pond × ERC</b><span>26-episode clean-energy series · funded &amp; produced</span><ul><li>What is the FT charge?</li><li>Can I sell my extra solar power?</li><li>Net Billing / Net Metering</li><li>Solar panels past their lifespan</li></ul><a href="https://youtube.com/playlist?list=PLHlro8jR4XnE0GOSKiXhIUa_no6X3wToy" style="margin-top:auto;font-weight:600;color:var(--acc);text-decoration:none">Watch all 26 episodes ↗</a></div><figcaption>Proposal by me · series produced</figcaption></figure></div></div><div class="mg"><div class="mh"><div><h3>Art · Prachanmua</h3><p>Original characters, sci-fi × fantasy.</p></div><a href="https://drive.google.com/drive/folders/14UlMJvSc--oEj37BO7wZsQk5jS8CAVx6">Full folder ↗</a></div><div class="strip2"><figure><img src="../img/s/art1.jpg" alt="Larvaux" loading="lazy"><figcaption>Larvaux</figcaption></figure><figure><img src="../img/s/art2.jpg" alt="Violar" loading="lazy"><figcaption>Violar</figcaption></figure><figure><img src="../img/s/art3.jpg" alt="Selene" loading="lazy"><figcaption>Selene</figcaption></figure></div></div></div></div></section>
+<style>
+.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(20px,4vw,48px)}
+.job{border-left:3px solid var(--acc);padding:0 0 26px 22px;position:relative}
+.job::before{content:"";position:absolute;left:-8px;top:4px;width:13px;height:13px;border-radius:50%;background:var(--acc)}
+.job.past{border-color:var(--line)}.job.past::before{background:var(--line)}
+.job h3 span{color:var(--mut);font-weight:500}
+.when{color:var(--mut);font-size:14px;margin:4px 0 8px}
+.job ul{margin:0;padding-left:18px}.subh{font-size:15px;text-transform:none;color:var(--mut);margin:8px 0 10px 25px}.job li{margin:4px 0}
+.side h3{margin:0 0 6px;font-size:16px}.side p{margin:0 0 18px;color:var(--mut);font-size:15px}
+@media(max-width:760px){.tl{grid-template-columns:1fr}.side{order:2}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">7+ years in video and social, 4 years leading teams.</p>
+  <div class="tl">
+    <aside class="side">
+      <h3>Skills</h3>
+      <p><b>Leadership</b> — team management, creative direction, briefing editors and designers, content planning, weekly performance reporting</p>
+      <p><b>Content</b> — scriptwriting, storytelling, ad hooks and key messages, storyboarding, short-form video strategy, Facebook, TikTok, Instagram, X</p>
+      <p><b>Production</b> — Premiere Pro, After Effects, Photoshop, Illustrator, motion graphics, video direction</p>
+      <p><b>AI tools</b> — AI workflow automation, prompt engineering, Claude (custom skills, agents, scheduled automations), ChatGPT, Gemini, Adobe Firefly, team AI training</p>
+      <p><b>Art</b> — character design, illustration, digital painting (CLIP STUDIO PAINT), branding</p>
+      <p><b>Workspace</b> — Google Sheets, Google Docs, Canva</p>
+      <h3>Education</h3>
+      <p>B.A. Communication Arts, Bangkok University (2013–2017). Broadcasting major, Public Relations minor.</p>
+      <h3>Languages</h3>
+      <p>Thai — native. English — intermediate (comfortable reading &amp; listening; functional speaking &amp; writing).</p>
+    </aside>
+    <div>
+<div class="job"><h3>Creative Content Creator <span>· GTPRO Trader (Thailand) Co., Ltd.</span></h3><div class="when">Bangkok · Mar 2025 – Present</div><ul><li>Lead a 3-person creative team (2 Video Editors, 1 Graphic Designer) for a brand that builds trading indicators for TradingView, owning scripts, briefs, captions and team QA.</li><li>Deliver about 6 short-form videos and 2 image posts every week across Facebook and TikTok; the top-performing reel reached 1.06M views (97.5% from non-followers) and drove 5,333 link clicks.</li><li>Wrote the copy for weekly educational carousels; one RSI carousel reached 1.19M views (98.3% from non-followers).</li><li>Ad creatives reached up to 3.32 purchase ROAS on Facebook; one testimonial video ad reached 673K views and drove 84 purchases and 5,624 link clicks (Aug 2025 – Jan 2026).</li><li>Designed and deployed AI-powered content workflows (Claude + Google Workspace + Canva) that produce daily ad scripts every weekday and 2 educational carousels per week.</li><li>Built 3 custom AI skills trained on my own scripts and past high-performing ads; they turn real trade data into new hooks, scripts, editor briefs and captions. I review every output and keep the skills updated.</li><li>Led AI adoption for the team: set up a shared workspace, wrote the team's AI guidelines and ran the training.</li><li>Created a team task tracker in Google Sheets with custom workload rules to monitor output and approval status.</li><li>Escalated team attendance and workload issues to the CEO.</li></ul></div>
+<div class="job past"><h3>Creative <span>· Vithita Animation</span></h3><div class="when">Bangkok · May – Aug 2024 (3-month contract)</div><ul><li>Wrote the full proposal for “Pang Pond × ERC”, a 26-episode animated series on electricity and clean energy (concept, 3-act format, episode list, campaign plan); it was selected for funding by Thailand's Energy Regulatory Commission after my contract ended, and all 26 episodes were produced and released on YouTube (<a href="https://youtube.com/playlist?list=PLHlro8jR4XnE0GOSKiXhIUa_no6X3wToy">watch the series</a>).</li><li>Wrote 4 animated ad concepts for TPIS insurance (characters, story, scene scripts); the referral-promo spot was produced.</li><li>Wrote storylines and social content for the studio's original characters.</li></ul></div>
+<div class="job"><h3>Creative Supervisor <span>· OpenDurian</span></h3><div class="when">Bangkok · Mar 2020 – Apr 2024</div><ul><li>Most senior creative role in the company; led a team of up to 8 (3 creatives, 4 video editors, 1 producer) and hired 3–5 of them.</li><li>Owned the team's P&amp;L against a cost target of 3× payroll (company standard) and kept the team profitable throughout.</li><li>Handled performance issues, including formal written warnings, and made headcount decisions during company-wide layoffs.</li><li>Proposed a contract-based hiring model for campaign peaks to cut layoff costs and protect team morale; management found it promising.</li><li>Ran production of 15–36 marketing videos per month (ads, sales clips and YouTube lessons) for the KruDew English brand.</li><li>In May 2023, the team's TikTok ads (288 ads across campaigns) generated 8.5M impressions, 1,888 purchases and THB 1.3M in onsite sales at 3.29 ROAS.</li><li>On Facebook, my video ads generated 19,386 messaging conversations across 474 ads; one concept alone ran in 31 ads and drove THB 536K in tracked purchase value (<a href="#proof-fb">see results</a>).</li><li>Wrote, directed and shot long-form YouTube lessons for KruDew English, including on-location shoots; top videos reached 1.8M (Verb to Be), 1.5M (12 Tenses), 860K (100 Vocab A–Z) and 670K views (Verb to Do).</li><li>Wrote key messages, scripts and storyboards, and pitched new campaign ideas to the marketing team.</li><li>Edited videos with motion graphics in Premiere Pro and After Effects.</li><li>Reported marketing results weekly and used them to plan the next round of content.</li></ul></div>
+<div class="job past"><h3>Graphic Designer <span>· Rich 365 Media Solution</span></h3><div class="when">Bangkok · Jan – Sep 2019</div><ul><li>Designed social media graphics and managed content for client pages.</li></ul></div>
+<h3 class="subh">Personal project</h3><div class="job"><h3>AI-assisted creative studio <span>· Prachanmua (personal art brand)</span></h3><div class="when">Nov 2026 – Present</div><ul><li>Designed a team of AI agents in Claude, each with its own role (trend research, content strategy, video editing, marketing, scheduling, creative review), to run content for my art brand.</li><li>Set up scheduled automations that research trends, draft post ideas and captions, and log work in a Google Sheets job board with a live dashboard.</li><li>Built a review gate so every output is checked against brand rules before it reaches me, plus a weekly meeting cycle that turns results into the next week's plan.</li><li>Used platform insights (follower activity times) to move posting slots to peak hours.</li><li>Produced short-form process videos, carousels and covers from my own artwork for Instagram, TikTok, Facebook, X and DeviantArt.</li></ul></div>
+<h3 class="subh">Programs &amp; pitching</h3><div class="job"><ul><li>Content Lab Animation 2024 (CEA, Thailand) — Selected with the original 2D animation IP “Manii” (12 × 3-min series) for a 10-week development program of workshops and mentoring, Jul–Sep 2024.</li><li>Kre8tif! Elevator Pitch 2024 (MDEC, Malaysia) — Wrote the full pitch deck (logline, characters, story and episode concepts); the project was pitched online to an international panel, Aug 2024.</li></ul></div>    </div>
+  </div>
+</div></section>
+
+<style>
+.ai{background:var(--plum);color:var(--ink)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
+.st{background:var(--plum2);border:1px solid var(--line);border-radius:16px;padding:18px;position:relative}
+.sub{font-size:17px;margin:6px 0 12px}
+.two2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}.two2 ul{margin:0;padding-left:18px;color:var(--mut);font-size:15px}.two2 li{margin:5px 0}
+.tools{margin-top:22px;color:var(--mut);font-size:15px}.tools b{color:var(--ink)}
+@media(max-width:760px){.two2{grid-template-columns:1fr}}
+.st::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--acc);font-weight:700}
+.st:last-child::after{content:none}
+.st h3{font-size:17px;margin-bottom:6px}.st h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--acc);color:var(--on-acc);font-size:13px;margin-right:8px;vertical-align:2px}.st p{margin:0;color:var(--mut);font-size:14.5px}
+
+@media(max-width:820px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.st::after{content:none}}
+@media(max-width:480px){.flow{grid-template-columns:1fr}}
+</style>
+<section class="band ai" id="ai"><div class="wrap">
+  <h2>AI workflow</h2>
+  <p class="lede">How I ship more content with a small team, without losing the human creative voice.</p>
+  <h3 class="sub">At GTPRO · in daily production</h3>
+  <div class="flow">
+    <div class="st"><h3>Trade Script skill</h3><p>Turns real trade data (BUY/SELL + price) into 3 new hooks and an intro for ad clips, built from patterns in past high-performing ads. I write the chart explanation myself.</p></div>
+    <div class="st"><h3>Sell Script skill</h3><p>Plans scene-based and skit ads without on-camera faces: shot list, editor brief, caption and file naming, checked against current social trends.</p></div>
+    <div class="st"><h3>SMC Carousel skill</h3><p>Finds a fresh educational topic, writes every slide, a layout brief for the designer and the caption. 2 carousels a week.</p></div>
+    <div class="st"><h3>Scheduled runs</h3><p>Ad scripts are drafted automatically every weekday and saved to Google Docs. I review every output and keep the skills updated.</p></div>
+  </div>
+  <div class="two2">
+    <div><h3 class="sub">Team setup</h3><ul><li>Shared AI workspace for the team (2 video editors, 1 graphic designer), written AI guidelines and hands-on training.</li><li>Google Sheets task tracker with workload rules to monitor output and approval status.</li></ul></div>
+    <div><h3 class="sub">Personal project · AI studio for my art brand</h3><ul><li>Role-based AI agents in Claude: trend research, content strategy, video editing, marketing, scheduling and creative review.</li><li>Scheduled automations draft post ideas and captions and log work in a Google Sheets job board.</li><li>A review gate checks every output against brand rules; a weekly meeting cycle turns results into the next plan.</li></ul></div>
+  </div>
+  <p class="tools"><b>Tools</b> · Claude (custom skills, agents, scheduled tasks) · ChatGPT · Gemini · Adobe Firefly · Google Workspace · Canva</p>
+</div></section>
+
+<style>
+.artg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.proc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.proc figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.proc img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.proc figcaption{font-size:13px;color:#5d566b;padding:6px 10px}
+.idea{font-size:15px;line-height:1.6;color:var(--mut);margin:0 0 4px;max-width:60ch}
+.final{border-radius:18px;overflow:hidden;border:1px solid var(--line);margin-top:10px}.final img{width:100%;display:block}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.logo{width:64px;height:64px;border-radius:50%;border:2px solid var(--acc);overflow:hidden;background:#fff;margin:0 0 14px}.logo img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.artg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="art"><div class="wrap artg">
+  <div>
+    <div class="proc">
+      <figure><img src="../img/fin1.jpg" alt="Finnegal Barbel line art"><figcaption>Line art</figcaption></figure>
+      <figure><img src="../img/fin2.jpg" alt="Finnegal Barbel flat colour"><figcaption>Flat colour</figcaption></figure>
+      <figure><img src="../img/fin3.jpg" alt="Finnegal Barbel shading"><figcaption>Shading</figcaption></figure>
+    </div>
+    <div class="final"><img src="../img/findone.jpg" alt="Finished illustration of Finnegal Barbel at his desk"></div>
+  </div>
+  <div>
+    <div class="logo"><img src="../img/logo.jpg" alt="Prachanmua logo"></div>
+    <h2>Art · Prachanmua</h2>
+    <p class="lede" style="margin-bottom:12px">Character design as <b>Prachanmua</b>, in CLIP STUDIO PAINT: everyday people turned into half-creatures, with a sci-fi × fantasy twist.</p>
+    <p class="lede" style="margin-top:0;margin-bottom:10px">Finnegal Barbel, from line art to finish.</p>
+    <p class="idea"><b>The idea:</b> I have a playful streak and like doing things differently. I wondered what a classic boss pose would look like with a fish for a head, so I sketched the CEO pose first and swapped the head after. I love sci-fi mixed with fantasy, so he holds a harpoon-like spear. His office sits on the seabed among broken temple pillars, like a city worn down by the sea, and the deep blue palette points to his home in the deep ocean.</p>
+    <div class="soc">
+      <a class="btn" href="https://drive.google.com/drive/folders/1592EM2HO3bHwWXzZecGLgmOHRzn3LoMi">Artwork &amp; process video</a>
+      <a class="btn" href="https://www.instagram.com/prachanmua/">Instagram</a>
+      <a class="btn" href="https://www.tiktok.com/@prachanmua">TikTok</a>
+      <a class="btn" href="https://x.com/GREENPE71316891">X</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--plum);color:var(--ink);text-align:center}
+.contact h2{font-size:clamp(30px,5vw,48px);border:0;padding:0}
+.contact p{max-width:52ch;margin:12px auto 22px;color:var(--mut)}
+.contact .cta{justify-content:center}.contact .btn.solid{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+.mail{font:600 18px "Space Grotesk";margin-top:16px;user-select:all}
+footer{padding:22px;text-align:center;color:var(--mut);font-size:13.5px}
+</style>
+<section class="band contact" id="contact"><div class="wrap"><img class="cmoon" src="img/moon_ink.png" alt="">
+  <h2>Let's make content that sells</h2>
+  <p>Open to Creative Content Lead and Head of Content roles in Bangkok.</p>
+  <div class="cta">
+    <button class="btn solid" id="copy" type="button" style="font:inherit;font-weight:600;cursor:pointer">Email me</button>
+    <a class="btn" href="https://www.linkedin.com/in/pongpoch-wetchapram-a45208226">LinkedIn</a>
+    <a class="btn" href="https://drive.google.com/drive/folders/1LYccDEMR8s8U1NkNjRFCCemDniLgh0W7">Full portfolio</a>
+  </div>
+  <div class="mail">freezesosis@gmail.com</div>
+</div></section>
+
+<style>
+.proof{display:none;position:fixed;inset:0;z-index:20;background:#0b0d12d9;padding:max(4vw,12px);overflow:auto}
+.proof:target{display:grid;place-items:start center}
+.pbox{background:var(--card);color:var(--ink);border-radius:18px;max-width:720px;width:100%;padding:clamp(18px,3vw,30px);position:relative;margin:auto}
+.pbox h3{padding-right:44px}.pbox>p{color:var(--mut);margin:6px 0 0;font-size:14.5px}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:16px 0}
+.pk div{background:var(--plum);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pk b{display:block;font:700 24px/1.1 "Space Grotesk";color:var(--acc);white-space:nowrap}.pk span{display:block;font-size:13.5px;color:var(--mut);margin-top:4px}
+.pbox figure{margin:12px 0 0}.pbox figure img{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#fff}
+.pbox figcaption{font-size:13px;color:var(--mut);margin-top:6px}
+.pbox table{width:100%;border-collapse:collapse;margin:6px 0;font-size:15px}
+.pbox td{padding:9px 4px;border-bottom:1px solid var(--line)}.pbox td:last-child{text-align:right;font-family:"Space Grotesk";font-weight:700;white-space:nowrap}
+.pbox td a{text-decoration:none}
+.x{position:absolute;top:10px;right:12px;width:44px;height:44px;display:grid;place-items:center;text-decoration:none;font-size:26px;border-radius:50%}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:14px 0 8px;border-radius:12px}.deck img{flex:0 0 100%;width:100%;scroll-snap-align:center;border-radius:12px;border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover}
+.dnav{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--mut);font-size:14px}.dnav .btn{padding:6px 16px;font-size:20px}
+.pbox .map td{font-family:inherit;font-weight:400;text-align:left;white-space:normal}.pbox .map td b{font-weight:600}.pbox .map td.go2{text-align:right;white-space:nowrap}.pbox .tour{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.pbox .map td.go2{text-align:left}}
+.pbox .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+</style>
+<div class="proof" id="proof-reel" role="dialog" aria-label="Top organic reel · GTPRO"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>Top organic reel · GTPRO</h3><p>Facebook insights for the top organic reel.</p>
+  <div class="pk"><div><b>1.06M</b><span>views</span></div><div><b>97.5%</b><span>non-followers</span></div><div><b>5,333</b><span>link clicks</span></div><div><b>11,143</b><span>engagements</span></div></div>
+  <figure><img src="../img/ev_reel_views.jpg" alt="Views over time · 1,063,072 views" loading="lazy"><figcaption>Views over time · 1,063,072 views</figcaption></figure><figure><img src="../img/ev_reel_audience.jpg" alt="Followers vs non-followers, audience and link clicks" loading="lazy"><figcaption>Followers vs non-followers, audience and link clicks</figcaption></figure>
+  <div class="cta"><a class="btn solid" href="https://www.facebook.com/share/v/1CU2fYG46a/">Watch on Facebook</a><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<div class="proof" id="proof-rsi" role="dialog" aria-label="RSI carousel · GTPRO"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>RSI carousel · GTPRO</h3><p>Educational carousel “What RSI is and why most gold traders use it wrong”. Facebook post insights.</p>
+  <div class="pk"><div><b>1.19M</b><span>views</span></div><div><b>98.3%</b><span>non-followers</span></div><div><b>57,373</b><span>clicks</span></div><div><b>1,673</b><span>shares</span></div></div>
+  <figure><img src="../img/rsi_slides.jpg" alt="Carousel slides 1–2" loading="lazy"><figcaption>Carousel slides (I wrote the copy and briefed the designer)</figcaption></figure>
+  <figure><img src="../img/ev_rsi_insights.jpg" alt="Facebook insights: views, engagement, followers" loading="lazy"><figcaption>1,185,615 views · 372,652 viewers · 62,986 engagements · 396 new follows</figcaption></figure>
+  <figure><img src="../img/ev_rsi_audience.jpg" alt="Traffic sources and audience age" loading="lazy"><figcaption>Where views came from and who viewed</figcaption></figure>
+  <div class="cta"><a class="btn solid" href="https://www.facebook.com/share/p/1KN6D5TDZF/">See the post on Facebook</a><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<div class="proof" id="proof-testi" role="dialog" aria-label="Testimonial video ad · GTPRO"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>Testimonial video ad · GTPRO</h3><p>“1 month with GTPRO” · Facebook insights and ads report, 1 Aug 2025 – 31 Jan 2026.</p>
+  <div class="pk"><div><b>673K</b><span>Facebook views</span></div><div><b>92.3%</b><span>non-followers</span></div><div><b>5,624</b><span>link clicks</span></div><div><b>84</b><span>purchases</span></div></div>
+  <figure><img src="../img/testi.jpg" alt="Ads Manager: 84 purchases, 464 messaging contacts" loading="lazy"><figcaption>Ads Manager: 84 purchases, 464 messaging contacts</figcaption></figure><figure><img src="../img/ev_testi_insights.jpg" alt="Views, retention and engagement" loading="lazy"><figcaption>Views, retention and engagement</figcaption></figure><figure><img src="../img/ev_testi_audience.jpg" alt="Followers vs non-followers, audience and link clicks" loading="lazy"><figcaption>Followers vs non-followers, audience and link clicks</figcaption></figure>
+  <div class="cta"><a class="btn solid" href="https://www.facebook.com/share/v/1ccT5rD2Dy/">Watch on Facebook</a><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<div class="proof" id="proof-fb" role="dialog" aria-label="Facebook messaging ads · OpenDurian (KruDew)"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>Facebook messaging ads · OpenDurian (KruDew)</h3><p>Video ads I wrote for KruDew English and KruDew TOEIC (Nov 2023 – Mar 2024). Facebook Ads Manager, lifetime results; purchase value is as tracked by Meta.</p>
+  <div class="pk"><div><b>19,386</b><span>messaging conversations · 474 ads</span></div><div><b>THB 536K</b><span>tracked purchase value · one concept, 31 ads</span></div><div><b>THB 30.75</b><span>best cost per conversation</span></div><div><b>4.1K</b><span>shares on one ad post</span></div></div>
+  <figure><img src="../img/fb_kd_table.jpg" alt="Ads Manager: 'want to speak but can't find the words' concept, 31 ads" loading="lazy"><figcaption>“Want to speak English but can't find the words”: 31 ads · THB 536,684 tracked purchase value · 3,453 conversations</figcaption></figure>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><figure><img src="../img/fb_kd_post.jpg" alt="KruDew English video ad post" loading="lazy"><figcaption>1.5K comments · 998 shares</figcaption></figure><figure><img src="../img/fb_job_post.jpg" alt="KruDew TOEIC video ad post" loading="lazy"><figcaption>“5 jobs with great benefits”: 4.1K shares</figcaption></figure></div>
+  <figure><img src="../img/fb_job_table.jpg" alt="Ads Manager: jobs concept, 10 ads" loading="lazy"><figcaption>“5 jobs with great benefits”: 2,143 conversations at THB 90.99 each</figcaption></figure>
+  <figure><img src="../img/fb_all.jpg" alt="Ads Manager: all ads tagged with my name" loading="lazy"><figcaption>All 474 ads I made: 19,386 conversations · avg THB 125.42 each (thumbnails showing only the logo are ads whose video was later removed)</figcaption></figure>
+  <div class="cta"><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<div class="proof" id="proof-tiktok" role="dialog" aria-label="TikTok ads · OpenDurian (KruDew English)"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>TikTok ads · OpenDurian (KruDew English)</h3><p>May 2023 · ads running my team's video creatives, from the company tracking sheet (TikTok Ads Manager export).</p>
+  <div class="pk"><div><b>THB 1.3M</b><span>onsite sales</span></div><div><b>1,888</b><span>purchases</span></div><div><b>3.29</b><span>purchase ROAS</span></div><div><b>288</b><span>ads running</span></div></div>
+  <table><tbody><tr><td>TikTok ads running (across campaigns)</td><td>288</td></tr><tr><td>Impressions</td><td>8,491,311</td></tr><tr><td>Clicks</td><td>59,020</td></tr><tr><td>Completed purchases (onsite)</td><td>1,888</td></tr><tr><td>Onsite sales value</td><td>THB 1,297,165</td></tr><tr><td>Purchase ROAS</td><td>3.29</td></tr></tbody></table>
+  <div class="cta"><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<div class="proof" id="proof-verb" role="dialog" aria-label="KruDew English · YouTube lessons"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>KruDew English · YouTube lessons</h3><p>Long-form lessons I wrote, directed and shot. View counts as of December 2026.</p>
+  <div class="pk"><div><b>1.8M</b><span>Verb to Be</span></div><div><b>670K</b><span>Verb to Do</span></div><div><b>360K</b><span>Present Simple</span></div><div><b>350K</b><span>Verb to Have</span></div></div>
+  <figure><img src="../img/verbtobe.jpg" alt="Verb to Be — explained in one video" loading="lazy"><figcaption>Verb to Be — explained in one video</figcaption></figure><table><tbody><tr><td><a href="https://www.youtube.com/watch?v=IznbxGpQsuA">Verb to Be — explained in one video ↗</a></td><td>1.8M</td></tr><tr><td><a href="https://www.youtube.com/watch?v=dPBmSFXPki4">Verb to Do (Do–Does–Did) ↗</a></td><td>670K</td></tr><tr><td><a href="https://www.youtube.com/watch?v=HY_h0Fx2tYc">Present Simple Tense ↗</a></td><td>360K</td></tr><tr><td><a href="https://www.youtube.com/watch?v=pmcuUci1X-o">Verb to Have (Has–Have–Had) ↗</a></td><td>350K</td></tr><tr><td><a href="https://youtu.be/b58VR2sWES0">Pronoun ↗</a></td><td></td></tr><tr><td><a href="https://youtu.be/wZUNL1oLcWw">Conjunctions — FANBOYS ↗</a></td><td></td></tr><tr><td><a href="https://www.youtube.com/watch?v=KD43515W4lY">Do vs Make ↗</a></td><td></td></tr><tr><td><a href="https://www.youtube.com/watch?v=OittWDb9QMo">Subject–Verb Agreement ↗</a></td><td></td></tr><tr><td><a href="https://www.youtube.com/watch?v=e-4AsCWWW5M">Present Continuous ↗</a></td><td></td></tr><tr><td><a href="https://youtu.be/-8sS1laZ9RI">Prepositions ↗</a></td><td></td></tr><tr><td><a href="https://www.youtube.com/watch?v=Fa4UldylY24">Blobfish ↗</a></td><td></td></tr><tr><td><a href="https://www.youtube.com/watch?v=Xlas4U1mVTc">Talking about illness ↗</a></td><td></td></tr><tr><td><a href="https://youtu.be/Zz1mBCydxqk">Describing body shapes ↗</a></td><td></td></tr></tbody></table>
+  <div class="cta"><a class="btn solid" href="https://www.youtube.com/watch?v=IznbxGpQsuA">Watch Verb to Be</a><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<div class="proof" id="proof-manii" role="dialog" aria-label="Manii · animation IP pitch"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>Manii · animation IP pitch</h3><p>Original 2D animation series. I wrote the pitch deck: logline, characters, story and episode concepts.</p>
+  <div class="pk"><div><b>12 × 3 min</b><span>series format</span></div><div><b>10 weeks</b><span>CEA development program</span></div><div><b>2024</b><span>Kre8tif! pitch (MDEC)</span></div></div>
+  <div class="deck" id="deck" tabindex="0" aria-label="Pitch deck slides"><img src="../img/manii/s-01.jpg" alt="Manii pitch deck slide 1" loading="lazy"><img src="../img/manii/s-02.jpg" alt="Manii pitch deck slide 2" loading="lazy"><img src="../img/manii/s-03.jpg" alt="Manii pitch deck slide 3" loading="lazy"><img src="../img/manii/s-04.jpg" alt="Manii pitch deck slide 4" loading="lazy"><img src="../img/manii/s-05.jpg" alt="Manii pitch deck slide 5" loading="lazy"><img src="../img/manii/s-06.jpg" alt="Manii pitch deck slide 6" loading="lazy"><img src="../img/manii/s-07.jpg" alt="Manii pitch deck slide 7" loading="lazy"><img src="../img/manii/s-10.jpg" alt="Manii pitch deck slide 8" loading="lazy"><img src="../img/manii/s-11.jpg" alt="Manii pitch deck slide 9" loading="lazy"><img src="../img/manii/s-13.jpg" alt="Manii pitch deck slide 10" loading="lazy"><img src="../img/manii/s-14.jpg" alt="Manii pitch deck slide 11" loading="lazy"><img src="../img/manii/s-16.jpg" alt="Manii pitch deck slide 12" loading="lazy"><img src="../img/manii/s-17.jpg" alt="Manii pitch deck slide 13" loading="lazy"><img src="../img/manii/s-18.jpg" alt="Manii pitch deck slide 14" loading="lazy"><img src="../img/manii/s-19.jpg" alt="Manii pitch deck slide 15" loading="lazy"><img src="../img/manii/s-20.jpg" alt="Manii pitch deck slide 16" loading="lazy"><img src="../img/manii/s-21.jpg" alt="Manii pitch deck slide 17" loading="lazy"><img src="../img/manii/s-22.jpg" alt="Manii pitch deck slide 18" loading="lazy"><img src="../img/manii/s-23.jpg" alt="Manii pitch deck slide 19" loading="lazy"><img src="../img/manii/s-24.jpg" alt="Manii pitch deck slide 20" loading="lazy"><img src="../img/manii/s-25.jpg" alt="Manii pitch deck slide 21" loading="lazy"><img src="../img/manii/s-26.jpg" alt="Manii pitch deck slide 22" loading="lazy"><img src="../img/manii/s-27.jpg" alt="Manii pitch deck slide 23" loading="lazy"><img src="../img/manii/s-28.jpg" alt="Manii pitch deck slide 24" loading="lazy"><img src="../img/manii/s-29.jpg" alt="Manii pitch deck slide 25" loading="lazy"><img src="../img/manii/s-30.jpg" alt="Manii pitch deck slide 26" loading="lazy"><img src="../img/manii/s-31.jpg" alt="Manii pitch deck slide 27" loading="lazy"><img src="../img/manii/s-33.jpg" alt="Manii pitch deck slide 28" loading="lazy"><img src="../img/manii/s-34.jpg" alt="Manii pitch deck slide 29" loading="lazy"></div><div class="dnav"><button class="btn" type="button" data-d="-1" aria-label="Previous slide">‹</button><span id="dcount">1 / 29</span><button class="btn" type="button" data-d="1" aria-label="Next slide">›</button></div><table><tbody><tr><td>Content Lab Animation 2024 (CEA, Thailand)</td><td>Jul–Sep 2024</td></tr><tr><td>Kre8tif! Elevator Pitch 2024 (MDEC, Malaysia)</td><td>Aug 2024</td></tr></tbody></table>
+  <div class="cta"><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<div class="proof" id="proof-start" role="dialog" aria-label="Start here"><div class="pbox">
+  <a class="x" href="#work" aria-label="Close">×</a>
+  <h3>Start here · Portfolio guide</h3><p>Creative Content Lead · Performance Creative · Video &amp; Social · AI Workflow Systems.</p>
+  <div class="pk"><div><b>1.8M</b><span>views on a YouTube lesson I wrote, directed and shot</span></div><div><b>1.06M</b><span>views on a top GTPRO reel, 97.5% non-followers</span></div><div><b>THB 1.3M</b><span>onsite sales from my team's TikTok ads in one month</span></div><div><b>3.32</b><span>best purchase ROAS on a GTPRO Facebook ad</span></div></div>
+  <h3 style="font-size:17px;margin-top:6px">What's in this portfolio</h3>
+  <table class="map"><tbody><tr><td><b>Top reel · 1.06M views</b></td><td>GTPRO organic reel on Facebook, 97.5% non-followers</td><td class="go2"><a href="#proof-reel">Results</a> <a href="https://www.facebook.com/share/v/1CU2fYG46a/">Watch ↗</a></td></tr><tr><td><b>Testimonial ad · 673K views</b></td><td>“1 month with GTPRO” video ad: 84 purchases</td><td class="go2"><a href="#proof-testi">Results</a> <a href="https://www.facebook.com/share/v/1ccT5rD2Dy/">Watch ↗</a></td></tr><tr><td><b>RSI carousel · 1.19M views</b></td><td>GTPRO educational carousel, 98.3% non-followers</td><td class="go2"><a href="#proof-rsi">Results</a> <a href="https://www.facebook.com/share/p/1KN6D5TDZF/">Post ↗</a></td></tr><tr><td><b>TikTok ads · THB 1.3M</b></td><td>OpenDurian campaigns, May 2023, 3.29 ROAS</td><td class="go2"><a href="#proof-tiktok">Results</a></td></tr><tr><td><b>Facebook ads · THB 536K</b></td><td>OpenDurian video ads: 19,386 messaging conversations, 474 ads</td><td class="go2"><a href="#proof-fb">Results</a></td></tr><tr><td><b>GTPRO · Videos</b></td><td>Short-form ads and skits for a TradingView indicator brand, 2025 – now</td><td class="go2"><a href="https://drive.google.com/drive/folders/1Kfwf71JdArh5rho4Rvy3VUgPh6wwWOHG">Folder ↗</a></td></tr><tr><td><b>GTPRO · Carousels</b></td><td>Weekly educational carousels on SMC trading concepts</td><td class="go2"><a href="https://drive.google.com/drive/folders/1pq0E5fVMC311kcrnRDNtZGYmIGs_QjDH">Folder ↗</a></td></tr><tr><td><b>OpenDurian · KruDew English</b></td><td>Ads, sales clips and YouTube lessons, 2020 – 2024</td><td class="go2"><a href="#proof-verb">Lessons</a> <a href="https://drive.google.com/drive/folders/1A2mE6fx616M_-QLC2-SYaDPfc3aZq2gc">Folder ↗</a></td></tr><tr><td><b>Manii · animation pitch</b></td><td>Original IP pitch deck, CEA and MDEC programs</td><td class="go2"><a href="#proof-manii">Deck</a></td></tr><tr><td><b>AI workflow</b></td><td>The custom AI skills and automations I run in production</td><td class="go2"><a href="#ai">Read</a></td></tr><tr><td><b>Graphic design</b></td><td>Social graphics for retail clients and key visuals, 2019</td><td class="go2"><a href="https://drive.google.com/drive/folders/1EQWce94Okn8zlbW9yOnF0KYhEn9d_Agu">Folder ↗</a></td></tr><tr><td><b>Art · Prachanmua</b></td><td>Character design and digital painting</td><td class="go2"><a href="#art">See</a> <a href="https://drive.google.com/drive/folders/14UlMJvSc--oEj37BO7wZsQk5jS8CAVx6">Folder ↗</a></td></tr></tbody></table>
+  <h3 style="font-size:17px;margin-top:22px">Suggested 3-minute tour</h3>
+  <ol class="tour"><li>Check the numbers in Results.</li><li>Open the top reel, then 2–3 clips in GTPRO · Videos.</li><li>Play the Verb to Be lesson (1.8M views).</li><li>Skim the AI workflow to see how the team ships weekly.</li></ol>
+  <div class="cta"><a class="btn" href="#work">Back to work</a></div>
+</div></div>
+<footer>Pongpoch (Green) Wetchapram · Bangkok, Thailand</footer>
+
+<script>
+{
+  const b=document.getElementById('copy');
+  b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('freezesosis@gmail.com');b.textContent='Email copied ✓'}catch(e){b.textContent='freezesosis@gmail.com'}setTimeout(()=>b.textContent='Email me',2200)});
+  const deck=document.getElementById('deck'),dc=document.getElementById('dcount');
+  if(deck){const n=deck.children.length;const cur=()=>Math.round(deck.scrollLeft/deck.clientWidth);
+    const go=d=>{const i=Math.max(0,Math.min(n-1,cur()+d));deck.children[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})};
+    document.querySelectorAll('.dnav .btn').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.d)));
+    deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+    deck.addEventListener('scroll',()=>{dc.textContent=(cur()+1)+' / '+n},{passive:true});}
+
+  const links=[...document.querySelectorAll('nav a.t')];
+  const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}}},{rootMargin:'-40% 0px -55% 0px'});
+  secs.forEach(s=>s&&io.observe(s));
+}
+</script>
+</body>
+</html>
