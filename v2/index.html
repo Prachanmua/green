@@ -43,7 +43,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .stage{position:relative}
 .stage .moon{position:absolute;width:118px;left:2%;top:6%;border-radius:50%;border:5px solid #fff;background:#fff;transform:rotate(10deg);box-shadow:0 6px 18px #0002;z-index:2}
 .mnote{position:absolute;left:0;top:calc(6% + 128px);transform:rotate(-5deg);white-space:nowrap}
-.quick{display:flex;gap:18px;margin-top:14px;font-size:15px}.quick a{color:var(--mut)}.quick a:hover{color:var(--acc)}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.quick a{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--card)}.quick a:hover{border-color:var(--acc);color:var(--acc)}
 .kpis{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 a.k{text-decoration:none;color:inherit;position:relative;transition:border-color .2s}
 a.k:hover{border-color:var(--acc)}
