@@ -364,7 +364,14 @@ html{scroll-padding-top:70px;scroll-behavior:smooth}
     document.querySelectorAll('.dnav .btn').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.d)));
     deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
     deck.addEventListener('scroll',()=>{dc.textContent=(cur()+1)+' / '+n},{passive:true});}
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&location.hash.startsWith('#proof-'))location.hash='#work'});
+  let saved=null;const inProof=()=>location.hash.startsWith('#proof-');
+  const root=document.documentElement,restore=y=>{root.style.scrollBehavior='auto';scrollTo(0,y);requestAnimationFrame(()=>{root.style.scrollBehavior=''})};
+  const closeProof=()=>{const y=saved;saved=null;root.style.scrollBehavior='auto';location.hash='';history.replaceState(null,'',location.pathname+location.search);restore(y)};
+  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href');
+    if(h.startsWith('#proof-')){if(!inProof())saved=window.scrollY;return}
+    if(h==='#work'&&a.closest('.proof')&&saved!==null){e.preventDefault();closeProof()}});
+  window.addEventListener('hashchange',()=>{if(!inProof()&&saved!==null){const y=saved;saved=null;restore(y)}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&inProof()){if(saved!==null)closeProof();else location.hash='#work'}});
 }
 </script>
 </body>
