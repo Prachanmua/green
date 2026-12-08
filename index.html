@@ -35,6 +35,19 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 .hand{font:700 19px/1.15 "Gaegu",cursive;color:var(--acc)}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* moon guide: Prachanmua shows up at a few stops */
+.moonnote{display:flex;align-items:center;gap:10px;margin:16px 0 0;font:700 19px/1.15 "Gaegu",cursive;color:var(--acc)}
+.moonnote .mh{width:62px;height:62px;aspect-ratio:1;object-fit:cover;flex:none;background:#fff;border-radius:50%;padding:0;border:2px solid var(--frame);transform:rotate(-8deg)}
+.moonnote.r .mh{transform:rotate(10deg)}
+.hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:6px 20px}
+.hd .moonnote{margin:0 0 8px}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:18px max(5vw,16px);color:var(--mut);font-size:14px}
+.foot .moonnote{margin:0;font-size:17px;color:var(--mut)}
+.foot .mh{width:44px;height:44px;transform:rotate(-80deg);opacity:.85}
+.deckg .tc{position:relative;isolation:isolate;background:none;border-color:transparent}
+.deckg .tc::after{content:"";position:absolute;inset:-2px;z-index:-1;border-radius:16px;border:2px solid var(--frame);background:var(--bg)}
+@media(max-width:760px){.moonnote{font-size:17px}.moonnote .mh{width:50px;height:50px}}
 </style>
 </head>
 <body>
@@ -92,7 +105,7 @@ html{scroll-padding-top:70px;scroll-behavior:smooth}
 <li><a href="#proof-fb"><b>19,386</b><span>chats from 474 ads I made, as low as THB 30.75 each</span></a></li>
 </ul>
 <a class="now" href="#proof-reel"><span class="dot" aria-hidden="true"></span><span>Now at GTPRO: a reel with <b>1.06M views</b>, 97.5% from non-followers</span></a>
-<p class="tap">Tap a number to see the screenshots behind it.</p>
+<p class="moonnote"><img class="mh" src="img/moon_head.png" alt="" aria-hidden="true"><span>tap a number, the receipts are inside</span></p>
 </div>
 <p class="sub">7+ years in video and social content and 4+ years leading creative teams of 3–8. I write the scripts and ad hooks, direct editors and designers, tie content to sales, and build AI workflows that ship content faster.</p>
 <div class="cta"><a class="btn solid" href="#work">See the work</a><a class="btn" href="https://drive.google.com/file/d/1p3qCv50vC4I6w6jdVxfs256i5oS05pvc/view">Download CV</a></div>
@@ -152,7 +165,7 @@ html{scroll-padding-top:70px;scroll-behavior:smooth}
 @media(max-width:1000px){.deckg{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:760px){.deckg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:340px){.deckg{grid-template-columns:1fr}}
 </style>
 <section class="band work" id="work"><div class="wrap">
-<h2>My work</h2>
+<div class="hd"><h2>My work</h2><p class="moonnote r"><img class="mh" src="img/moon_head.png" alt="" aria-hidden="true"><span>every card has a real result behind it</span></p></div>
 <p class="lede">Each card shows the result first. Open one for the platform screenshots behind the number.</p>
 <div class="deckg">
 <a class="tc" href="#proof-reel"><div class="im"><img src="img/reel_frame.jpg" alt="Frame from the GTPRO reel" loading="lazy"></div><div class="val">1.06M views</div><h3>Organic reel · GTPRO</h3><p>A reel for a TradingView indicator brand. 97.5% of viewers didn't follow the page.</p><span class="go">See results</span></a>
@@ -184,7 +197,7 @@ html{scroll-padding-top:70px;scroll-behavior:smooth}
 @media(max-width:420px){.steps{grid-template-columns:1fr}}
 </style>
 <section class="band" id="ai"><div class="wrap">
-<h2>AI workflow</h2>
+<div class="hd"><h2>AI workflow</h2><p class="moonnote r"><img class="mh" src="img/moon_head.png" alt="" aria-hidden="true"><span>the skills draft. I decide.</span></p></div>
 <p class="lede">How a GTPRO trade becomes an ad clip. The skills draft; I write the part viewers check and approve everything.</p>
 <ol class="steps">
 <li><b>A real trade</b>The trader shares the entry: direction, price and timeframe.</li>
@@ -355,7 +368,7 @@ html{scroll-padding-top:70px;scroll-behavior:smooth}
   <div class="deck" id="deck" tabindex="0" aria-label="Pitch deck slides"><img src="img/manii/s-01.jpg" alt="Manii pitch deck slide 1" loading="lazy"><img src="img/manii/s-02.jpg" alt="Manii pitch deck slide 2" loading="lazy"><img src="img/manii/s-03.jpg" alt="Manii pitch deck slide 3" loading="lazy"><img src="img/manii/s-04.jpg" alt="Manii pitch deck slide 4" loading="lazy"><img src="img/manii/s-05.jpg" alt="Manii pitch deck slide 5" loading="lazy"><img src="img/manii/s-06.jpg" alt="Manii pitch deck slide 6" loading="lazy"><img src="img/manii/s-07.jpg" alt="Manii pitch deck slide 7" loading="lazy"><img src="img/manii/s-10.jpg" alt="Manii pitch deck slide 8" loading="lazy"><img src="img/manii/s-11.jpg" alt="Manii pitch deck slide 9" loading="lazy"><img src="img/manii/s-13.jpg" alt="Manii pitch deck slide 10" loading="lazy"><img src="img/manii/s-14.jpg" alt="Manii pitch deck slide 11" loading="lazy"><img src="img/manii/s-16.jpg" alt="Manii pitch deck slide 12" loading="lazy"><img src="img/manii/s-17.jpg" alt="Manii pitch deck slide 13" loading="lazy"><img src="img/manii/s-18.jpg" alt="Manii pitch deck slide 14" loading="lazy"><img src="img/manii/s-19.jpg" alt="Manii pitch deck slide 15" loading="lazy"><img src="img/manii/s-20.jpg" alt="Manii pitch deck slide 16" loading="lazy"><img src="img/manii/s-21.jpg" alt="Manii pitch deck slide 17" loading="lazy"><img src="img/manii/s-22.jpg" alt="Manii pitch deck slide 18" loading="lazy"><img src="img/manii/s-23.jpg" alt="Manii pitch deck slide 19" loading="lazy"><img src="img/manii/s-24.jpg" alt="Manii pitch deck slide 20" loading="lazy"><img src="img/manii/s-25.jpg" alt="Manii pitch deck slide 21" loading="lazy"><img src="img/manii/s-26.jpg" alt="Manii pitch deck slide 22" loading="lazy"><img src="img/manii/s-27.jpg" alt="Manii pitch deck slide 23" loading="lazy"><img src="img/manii/s-28.jpg" alt="Manii pitch deck slide 24" loading="lazy"><img src="img/manii/s-29.jpg" alt="Manii pitch deck slide 25" loading="lazy"><img src="img/manii/s-30.jpg" alt="Manii pitch deck slide 26" loading="lazy"><img src="img/manii/s-31.jpg" alt="Manii pitch deck slide 27" loading="lazy"><img src="img/manii/s-33.jpg" alt="Manii pitch deck slide 28" loading="lazy"><img src="img/manii/s-34.jpg" alt="Manii pitch deck slide 29" loading="lazy"></div><div class="dnav"><button class="btn" type="button" data-d="-1" aria-label="Previous slide">‹</button><span id="dcount">1 / 29</span><button class="btn" type="button" data-d="1" aria-label="Next slide">›</button></div><table><tbody><tr><td>Content Lab Animation 2024 (CEA, Thailand)</td><td>Jul–Sep 2024</td></tr><tr><td>Kre8tif! Elevator Pitch 2024 (MDEC, Malaysia)</td><td>Aug 2024</td></tr></tbody></table>
   <div class="cta"><a class="btn" href="#work">Back to work</a></div>
 </div></div>
-<footer style="padding:18px max(5vw,16px);color:var(--mut);font-size:14px">Pongpoch (Green) Wetchapram · Bangkok, Thailand</footer>
+<footer class="foot"><span>Pongpoch (Green) Wetchapram · Bangkok, Thailand</span><span class="moonnote sleep"><img class="mh" src="img/moon_head.png" alt="" aria-hidden="true"><span>off to draw. zzz</span></span></footer>
 <script>
 {
   const deck=document.getElementById('deck'),dc=document.getElementById('dcount');
